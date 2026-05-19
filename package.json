@@ -1,0 +1,11 @@
+{
+  "name": "chat-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.cjs",
+    "dev:backend": "node scripts/dev.cjs --backend-only",
+    "dev:frontend": "node scripts/dev.cjs --frontend-only",
+    "dev:next": "npm --prefix frontend run dev:next"
+  }
+}

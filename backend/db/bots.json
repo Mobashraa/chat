@@ -1,0 +1,22 @@
+{
+  "default": {
+    "id": "default",
+    "name": "Home | AventIQ",
+    "base_prompt": "You are a helpful AI assistant.chatbot",
+    "model": "gpt-4o-mini",
+    "theme": "dark",
+    "collect_leads": false,
+    "lead_title": "Let's know each other!",
+    "source_url": null
+  },
+  "www-aventiq-ai": {
+    "id": "www-aventiq-ai",
+    "name": "Home | AventIQ",
+    "base_prompt": "You are a helpful AI assistant.chatbot",
+    "model": "gpt-4o-mini",
+    "theme": "dark",
+    "collect_leads": false,
+    "lead_title": "Let's know each other!",
+    "source_url": "https://www.aventiq.ai/"
+  }
+}
